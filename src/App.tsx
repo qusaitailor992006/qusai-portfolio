@@ -447,15 +447,26 @@ export function App() {
                 </pre>
               </div>
 
-              <div className="flex flex-wrap gap-2">
-                {selectedProject.stack.map((tech) => (
-                  <span
-                    key={tech}
-                    className="px-2.5 py-1 rounded-md bg-[#18181c] border border-white/[0.08] font-mono text-xs text-zinc-300"
-                  >
-                    {tech}
-                  </span>
-                ))}
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap gap-2">
+                  {selectedProject.stack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="px-2.5 py-1 rounded-md bg-[#18181c] border border-white/[0.08] font-mono text-xs text-zinc-300"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+                <a
+                  href={selectedProject.repoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-zinc-50 hover:bg-zinc-200 text-zinc-950 text-xs font-medium transition-colors"
+                >
+                  <Github className="w-3.5 h-3.5" strokeWidth={1.5} />
+                  <span>View repository</span>
+                </a>
               </div>
             </motion.div>
           </motion.div>

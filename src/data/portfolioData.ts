@@ -4,6 +4,7 @@ export interface ProjectFolderItem {
   subtitle: string;
   role: string;
   badge: string;
+  repoUrl: string;
   metrics: { label: string; value: string }[];
   stack: string[];
   cards: { title: string; summary: string }[];
@@ -42,6 +43,7 @@ export const PROJECTS: ProjectFolderItem[] = [
     subtitle: 'Stateful Multi-Agent Orchestration Plane & MCP Tool Firewall',
     role: 'Applied AI Systems Architect',
     badge: '12/12 evals · 100% block rate',
+    repoUrl: 'https://github.com/qusaitailor992006/conduit-agent-plane',
     metrics: [
       { label: 'Eval pass rate', value: '12/12 (100%)' },
       { label: 'Injection block', value: '100.0%' },
@@ -76,6 +78,7 @@ export const PROJECTS: ProjectFolderItem[] = [
     subtitle: 'Multi-Agent Contract Governance, Deal-Desk & ERP Execution Swarm',
     role: 'Forward-Deployed Agentic Automation Engineer',
     badge: '10/10 evals · $18,000 leakage caught',
+    repoUrl: 'https://github.com/qusaitailor992006/arbiter-deal-desk',
     metrics: [
       { label: 'Eval accuracy', value: '10/10 (100%)' },
       { label: 'Margin guardrail', value: '$18,000 saved' },
@@ -110,6 +113,7 @@ export const PROJECTS: ProjectFolderItem[] = [
     subtitle: 'Autonomous Multi-Entity Treasury & Reconciliation Close Swarm',
     role: 'FinTech & Enterprise AI Solutions Developer',
     badge: '8/8 evals · Debits == Credits',
+    repoUrl: 'https://github.com/qusaitailor992006/strata-treasury-swarm',
     metrics: [
       { label: 'Eval pass rate', value: '8/8 (100%)' },
       { label: 'Double-entry gate', value: 'Zero imbalance' },
@@ -144,6 +148,7 @@ export const PROJECTS: ProjectFolderItem[] = [
     subtitle: 'Continuous Adversarial Red-Teaming & Agent Reliability Eval Engine',
     role: 'AI Reliability & Deployment Readiness Engineer',
     badge: '14/14 probes · RELEASE_APPROVED',
+    repoUrl: 'https://github.com/qusaitailor992006/bastion-agent-evals',
     metrics: [
       { label: 'Probe pass rate', value: '14/14 (100%)' },
       { label: 'Groundedness', value: '100.0%' },
